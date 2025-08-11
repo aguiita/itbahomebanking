@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
+    <title>Home Banking | Rossum</title>
+    <link rel="icon" href="./img/logo.webp" type="image/weebp" />
+    <script
+      src="https://kit.fontawesome.com/82cfd2079d.js"
+      crossorigin="anonymous"
+    ></script>
+    <script defer src="./js/main.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+
+    <header class="main_header">
+      <button id="menuOpener"><i class="fa-solid fa-bars"></i></button>
+      <div class="logo">
+        <img src="./img/logo.webp" alt="Rossum Logo" />
+        <span><span class="logo_name">Rossum | </span>HomeBanking</span>
+      </div>
+      <div class="perfil_dropdown_container">
+        <ul class="dropdown">
+          <li>
+            <input id="check01" type="checkbox" name="menu" />
+            <label for="check01"
+              ><i class="fa-solid fa-user"></i><span id="user_name"></span
+            ></label>
+            <ul class="dropdown-content">
+              <li>
+                <a href="perfil.html"><i class="fas fa-user"></i>Ver perfil</a>
+              </li>
+              <hr />
+              <li>
+                <a href="index.html"
+                  ><i class="fas fa-arrow-right-from-bracket"></i>Cerrar
+                  sesión</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <aside class="side_menu_wrapper">
+      <div class="side_menu">
+        <div class="nav_area">
+          <nav>
+            <ul>
+              <li>
+                <a class="active" href="inicio.html"
+                  ><i class="fa-solid fa-house fa-icon"></i> Inicio</a
+                >
+              </li>
+              <li>
+                <a href="cuentas.html"
+                  ><i class="fa-solid fa-money-bill fa-icon"></i> Cuentas</a
+                >
+              </li>
+              <li>
+                <a href="transferencias.html"
+                  ><i class="fa-solid fa-arrow-right-arrow-left fa-icon"></i>
+                  Transferencias</a
+                >
+              </li>
+              <li>
+                <a href="conversor.html"
+                  ><i class="fa-solid fa-calculator fa-icon"></i> Conversor</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <nav>
+            <ul>
+              <li>
+                <a href="configuracion.html"
+                  ><i class="fa-solid fa-gear fa-icon"></i> Configuración</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </aside>
+    <div class="web_frame">
+      <div class="main_content">
+        <main class="dashboard">
+          <h1 class="screen-reader-only">Home Banking</h1>
+          <div class="dashboard_content">
+            <div class="balance">
+              <h2>Mi balance</h2>
+              <span class="balance__value">$43.521,08</span>
+            </div>
+
+            <div class="last-transactions">
+              <div class="transaction-list">
+                <h2>Últimas Transacciones</h2>
+                <div class="transaction-item">
+                  <div>Supermecado</div>
+                  <div style="color: red">-$79,76</div>
+                </div>
+                <div class="transaction-item">
+                  <div>Insumos medicos</div>
+                  <div style="color: green">+$512,45</div>
+                </div>
+                <div class="transaction-item">
+                  <div>Electrodomesticos</div>
+                  <div style="color: red">-$34,40</div>
+                </div>
+              </div>
+            </div>
+            <div class="spending-chart">
+              <h2>Mi Gasto</h2>
+              <img src="./img/chart1.png" alt="Grafico de gastos" />
+            </div>
+            <div class="last-transactions">
+              <div class="transaction-list">
+                <h2>Limite Crediticio</h2>
+                $4,000 / $10,000
+              </div>
+            </div>
+          </div>
+          <aside class="right-column">
+            <div class="side_content">
+              <div class="card-container">
+                <div class="card">
+                  <div>
+                    <div>Tarjeta de crédito</div>
+                    <div class="card-number">**** **** **** 7526</div>
+                  </div>
+                </div>
+                <div class="card">
+                  <div>
+                    <div>Tarjeta de débito</div>
+                    <div class="card-number">**** **** **** 8321</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </main>
+        <footer class="info-last">
+          <p>&copy; 2024 Banco Rossum. Todos los derechos reservados</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

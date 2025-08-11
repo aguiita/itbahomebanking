@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
+    <link rel="stylesheet" type="text/css" href="./css/transferencias.css" />
+    <title>Transferencias | Home Banking</title>
+    <link rel="icon" href="./img/logo.webp" type="image/weebp" />
+    <script
+      src="https://kit.fontawesome.com/82cfd2079d.js"
+      crossorigin="anonymous"
+    ></script>
+    <script defer src="./js/main.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="main_header">
+      <button id="menuOpener"><i class="fa-solid fa-bars"></i></button>
+      <div class="logo">
+        <img src="./img/logo.webp" alt="Rossum Logo" />
+        <span><span class="logo_name">Rossum | </span>HomeBanking</span>
+      </div>
+      <div class="perfil_dropdown_container">
+        <ul class="dropdown">
+          <li>
+            <input id="check01" type="checkbox" name="menu" />
+            <label for="check01"
+              ><i class="fa-solid fa-user"></i><span id="user_name"></span
+            ></label>
+            <ul class="dropdown-content">
+              <li>
+                <a href="perfil.html"><i class="fas fa-user"></i>Ver perfil</a>
+              </li>
+              <hr />
+              <li>
+                <a href="index.html"
+                  ><i class="fas fa-arrow-right-from-bracket"></i>Cerrar
+                  sesión</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <!-- Menú lateral -->
+    <aside class="side_menu_wrapper">
+      <div class="side_menu">
+        <div class="nav_area">
+          <nav>
+            <ul>
+              <li>
+                <a href="inicio.html"
+                  ><i class="fa-solid fa-house fa-icon"></i> Inicio</a
+                >
+              </li>
+              <li>
+                <a href="cuentas.html"
+                  ><i class="fa-solid fa-money-bill fa-icon"></i> Cuentas</a
+                >
+              </li>
+              <li>
+                <a class="active" href="transferencias.html"
+                  ><i class="fa-solid fa-arrow-right-arrow-left fa-icon"></i>
+                  Transferencias</a
+                >
+              </li>
+              <li>
+                <a href="conversor.html"
+                  ><i class="fa-solid fa-calculator fa-icon"></i> Conversor</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <nav>
+            <ul>
+              <li>
+                <a href="configuracion.html"
+                  ><i class="fa-solid fa-gear fa-icon"></i> Configuración</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </aside>
+    <div class="web_frame">
+      <div class="main_content">
+        <main class="dashboard">
+          <div class="dashboard_content">
+            <h1>Historial de transferencias</h1>
+            <table class="transaction-table">
+              <thead>
+                <tr>
+                  <th>Fecha</th>
+                  <th>Descripción</th>
+                  <th>Monto</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Fecha">2024-08-16</td>
+                  <td data-label="Descripción">Pago de tarjeta de crédito</td>
+                  <td class="negativo" data-label="Monto">- $3,200.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-15</td>
+                  <td data-label="Descripción">Depósito en cuenta</td>
+                  <td class="positivo" data-label="Monto">+ $5,000.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-14</td>
+                  <td data-label="Descripción">Compra en tienda online</td>
+                  <td class="negativo" data-label="Monto">- $1,200.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-13</td>
+                  <td data-label="Descripción">Transferencia enviada</td>
+                  <td class="negativo" data-label="Monto">- $2,000.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-12</td>
+                  <td data-label="Descripción">Transferencia recibida</td>
+                  <td class="positivo" data-label="Monto">+ $1,500.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-11</td>
+                  <td data-label="Descripción">Pago de servicios públicos</td>
+                  <td class="negativo" data-label="Monto">- $900.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-10</td>
+                  <td data-label="Descripción">Transferencia recibida</td>
+                  <td class="positivo" data-label="Monto">+ $8,000.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-09</td>
+                  <td data-label="Descripción">Retiro en cajero automático</td>
+                  <td class="negativo" data-label="Monto">- $500.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-08</td>
+                  <td data-label="Descripción">Transferencia enviada</td>
+                  <td class="negativo" data-label="Monto">- $1,000.00</td>
+                </tr>
+                <tr>
+                  <td data-label="Fecha">2024-08-07</td>
+                  <td data-label="Descripción">Transferencia recibida</td>
+                  <td class="positivo" data-label="Monto">+ $3,000.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </main>
+        <footer class="info-last">
+          <p>&copy; 2024 Banco Rossum. Todos los derechos reservados</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

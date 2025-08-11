@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
+    <link rel="stylesheet" type="text/css" href="./css/config.css" />
+    <link rel="stylesheet" type="text/css" href="./css/security.css" />
+    <title>Configuración | Home Banking</title>
+    <link rel="icon" href="./img/logo.webp" type="image/weebp" />
+    <script
+      src="https://kit.fontawesome.com/82cfd2079d.js"
+      crossorigin="anonymous"
+    ></script>
+    <script defer src="./js/main.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="main_header">
+      <button id="menuOpener"><i class="fa-solid fa-bars"></i></button>
+      <div class="logo">
+        <img src="./img/logo.webp" alt="Rossum Logo" />
+        <span><span class="logo_name">Rossum | </span>HomeBanking</span>
+      </div>
+      <div class="perfil_dropdown_container">
+        <ul class="dropdown">
+          <li>
+            <input id="check01" type="checkbox" name="menu" />
+            <label for="check01"
+              ><i class="fa-solid fa-user"></i><span id="user_name"></span
+            ></label>
+            <ul class="dropdown-content">
+              <li>
+                <a href="perfil.html"><i class="fas fa-user"></i>Ver perfil</a>
+              </li>
+              <hr />
+              <li>
+                <a href="index.html"
+                  ><i class="fas fa-arrow-right-from-bracket"></i>Cerrar
+                  sesión</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <!-- Menú lateral -->
+    <aside class="side_menu_wrapper">
+      <div class="side_menu">
+        <div class="nav_area">
+          <nav>
+            <ul>
+              <li>
+                <a href="inicio.html"
+                  ><i class="fa-solid fa-house fa-icon"></i> Inicio</a
+                >
+              </li>
+              <li>
+                <a href="cuentas.html"
+                  ><i class="fa-solid fa-money-bill fa-icon"></i> Cuentas</a
+                >
+              </li>
+              <li>
+                <a href="transferencias.html"
+                  ><i class="fa-solid fa-arrow-right-arrow-left fa-icon"></i>
+                  Transferencias</a
+                >
+              </li>
+              <li>
+                <a href="conversor.html"
+                  ><i class="fa-solid fa-calculator fa-icon"></i> Conversor</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <nav>
+            <ul>
+              <li>
+                <a class="active" href="configuracion.html"
+                  ><i class="fa-solid fa-gear fa-icon"></i> Configuración</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </aside>
+    <div class="web_frame">
+      <div class="main_content">
+        <div class="dashboard">
+          <aside class="sidebar">
+            <h2>Configuración</h2>
+            <ul>
+              <li>
+                <a href="perfil.html" class="">Perfil</a>
+              </li>
+              <li>
+                <a class="config-active" href="seguridad.html">Seguridad</a>
+              </li>
+              <li><a href="notificaciones.html">Notificaciones</a></li>
+              <li><a href="#">Preferencias</a></li>
+              <li><a href="#">Ayuda</a></li>
+            </ul>
+          </aside>
+          <main class="content">
+            <header class="header">
+              <h1>Configuración de Seguridad</h1>
+            </header>
+            <main class="content">
+              <section id="cambiar-contraseña">
+                <h2>Cambiar Contraseña</h2>
+                <form action="/cambiar-contraseña" method="post">
+                  <div class="form-group">
+                    <label for="current-password">Contraseña Actual</label>
+                    <input
+                      type="password"
+                      id="current-password"
+                      name="current-password"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="new-password">Nueva Contraseña</label>
+                    <input
+                      type="password"
+                      id="new-password"
+                      name="new-password"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="confirm-password"
+                      >Confirmar Nueva Contraseña</label
+                    >
+                    <input
+                      type="password"
+                      id="confirm-password"
+                      name="confirm-password"
+                      required
+                    />
+                  </div>
+                  <button type="submit">Cambiar Contraseña</button>
+                </form>
+              </section>
+
+              <section id="autenticacion">
+                <h2>Autenticación de Dos Factores</h2>
+                <p>
+                  Configura la autenticación de dos factores (2FA) para aumentar
+                  la seguridad de tu cuenta.
+                </p>
+                <form action="/configurar-2fa" method="post">
+                  <div class="form-group">
+                    <label for="phone">Número de Teléfono</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="+34 600 000 000"
+                      required
+                    />
+                  </div>
+                  <button type="submit">Configurar 2FA</button>
+                </form>
+              </section>
+            </main>
+          </main>
+        </div>
+        <footer class="info-last">
+          <p>&copy; 2024 Banco Rossum. Todos los derechos reservados</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

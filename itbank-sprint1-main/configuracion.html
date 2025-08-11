@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css" />
+    <link rel="stylesheet" type="text/css" href="./css/config.css" />
+    <title>Configuración | Home Banking</title>
+    <link rel="icon" href="./img/logo.webp" type="image/weebp" />
+    <script
+      src="https://kit.fontawesome.com/82cfd2079d.js"
+      crossorigin="anonymous"
+    ></script>
+    <script defer src="./js/main.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="main_header">
+      <button id="menuOpener"><i class="fa-solid fa-bars"></i></button>
+      <div class="logo">
+        <img src="./img/logo.webp" alt="Rossum Logo" />
+        <span><span class="logo_name">Rossum | </span>HomeBanking</span>
+      </div>
+      <div class="perfil_dropdown_container">
+        <ul class="dropdown">
+          <li>
+            <input id="check01" type="checkbox" name="menu" />
+            <label for="check01"
+              ><i class="fa-solid fa-user"></i><span id="user_name"></span
+            ></label>
+            <ul class="dropdown-content">
+              <li>
+                <a href="perfil.html"><i class="fas fa-user"></i>Ver perfil</a>
+              </li>
+              <hr />
+              <li>
+                <a href="index.html"
+                  ><i class="fas fa-arrow-right-from-bracket"></i>Cerrar
+                  sesión</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <!-- Menú lateral -->
+    <aside class="side_menu_wrapper">
+      <div class="side_menu">
+        <div class="nav_area">
+          <nav>
+            <ul>
+              <li>
+                <a href="inicio.html"
+                  ><i class="fa-solid fa-house fa-icon"></i> Inicio</a
+                >
+              </li>
+              <li>
+                <a href="cuentas.html"
+                  ><i class="fa-solid fa-money-bill fa-icon"></i> Cuentas</a
+                >
+              </li>
+              <li>
+                <a href="transferencias.html"
+                  ><i class="fa-solid fa-arrow-right-arrow-left fa-icon"></i>
+                  Transferencias</a
+                >
+              </li>
+              <li>
+                <a href="conversor.html"
+                  ><i class="fa-solid fa-calculator fa-icon"></i> Conversor</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <nav>
+            <ul>
+              <li>
+                <a class="active" href="configuracion.html"
+                  ><i class="fa-solid fa-gear fa-icon"></i> Configuración</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </aside>
+    <div class="web_frame">
+      <div class="main_content">
+        <div class="dashboard">
+          <div class="container">
+            <aside class="sidebar">
+              <h2>Configuración</h2>
+              <ul>
+                <li><a href="perfil.html" class="">Perfil</a></li>
+                <li><a href="seguridad.html">Seguridad</a></li>
+                <li><a href="notificaciones.html">Notificaciones</a></li>
+                <li><a href="#">Preferencias</a></li>
+                <li><a href="#">Ayuda</a></li>
+              </ul>
+            </aside>
+            <main class="content">
+              <section id="perfil">
+                <h3>Perfil</h3>
+                <p>Aquí puedes actualizar tus datos personales.</p>
+                <!-- Aquí agregarías los formularios y configuraciones relacionadas con el perfil -->
+              </section>
+              <section id="seguridad">
+                <h3>Seguridad</h3>
+                <p>
+                  Configura tus opciones de seguridad, como contraseñas y
+                  autenticación.
+                </p>
+                <!-- Aquí agregarías las opciones y configuraciones de seguridad -->
+              </section>
+              <section id="notificaciones">
+                <h3>Notificaciones</h3>
+                <p>Gestiona tus preferencias de notificación.</p>
+                <!-- Aquí agregarías las opciones de notificación -->
+              </section>
+              <section id="preferencias">
+                <h3>Preferencias</h3>
+                <p>Ajusta la apariencia y la funcionalidad de tu cuenta.</p>
+                <!-- Aquí agregarías las opciones de preferencia -->
+              </section>
+              <section id="ayuda">
+                <h3>Ayuda</h3>
+                <p>
+                  Encuentra respuestas a tus preguntas frecuentes y contacto con
+                  soporte.
+                </p>
+                <!-- Aquí agregarías las opciones de ayuda y soporte -->
+              </section>
+            </main>
+          </div>
+        </div>
+        <footer class="info-last">
+          <p>&copy; 2024 Banco Rossum. Todos los derechos reservados</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
